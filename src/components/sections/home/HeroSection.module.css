@@ -1,0 +1,129 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  min-height: 650px;
+  padding-block: 46px;
+  background: var(--black);
+}
+
+.photo {
+  z-index: -2;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg,
+    rgb(8 8 8 / 98%), rgb(8 8 8 / 91%) 36%,
+    rgb(8 8 8 / 41%) 60%, rgb(8 8 8 / 3%));
+}
+
+.message {
+  display: grid;
+  gap: 17px;
+  max-width: 815px;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 600 11px/17px var(--font-poppins), sans-serif;
+  letter-spacing: 1.9px;
+  color: var(--color-gold);
+}
+
+.eyebrow::before {
+  content: "";
+  width: 22px;
+  height: 1px;
+  background: var(--color-gold-dark);
+}
+
+/* The root layout supplies the local Montserrat variable font. */
+.heading {
+  color: var(--white);
+  font-weight: 800;
+  font-size: 70px;
+  line-height: 76px;
+  letter-spacing: -2.8px;
+}
+
+.heading span {
+  display: block;
+  color: var(--color-gold);
+}
+
+.description {
+  max-width: 500px;
+  font: 400 18px/27px var(--font-inter), sans-serif;
+  color: #d7d1c6;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.actions a { min-height: 45px; }
+@media (min-width: 740px) {
+  .actions a { justify-content: flex-start; }
+}
+.actions .explore {
+  width: 186px;
+  background: linear-gradient(143.7261360746401deg,
+    var(--color-gold) 8.2645%, var(--color-gold-dark) 90.909%);
+}
+.explore[aria-disabled="true"] { cursor: not-allowed; filter: none; }
+
+.actions .inquiry {
+  width: 153px;
+  color: var(--white);
+  background: #080808c7;
+  border-color: var(--color-border-secondary);
+}
+.actions .inquiry:hover { border-color: var(--color-gold); }
+
+@media (max-width: 959px) {
+  .message { max-width: 635px; }
+  .heading {
+    font-size: 60px;
+    line-height: 65px;
+    letter-spacing: -1.9px;
+  }
+  .heading span span { display: inline; }
+  .description { font-size: 16px; line-height: 24px; }
+}
+
+@media (max-width: 739px) {
+  .hero { min-height: 638px; padding-block: 30px; }
+  .hero::before {
+    background: linear-gradient(180deg, #080808e3, #080808c9 65%, #0808082e);
+  }
+  .message { max-width: 346px; }
+  .heading {
+    font-size: clamp(36px, 11.5vw, 43px);
+    line-height: 1.07;
+    letter-spacing: -1.25px;
+  }
+  .actions { flex-direction: column; }
+  .actions .explore {
+    width: 100%;
+    min-height: 43px;
+    border: 0;
+    background: linear-gradient(159.34481384312997deg,
+      var(--color-gold) 8.2645%, var(--color-gold-dark) 90.909%);
+  }
+  .actions .inquiry { width: 100%; }
+}
+
+@media (max-width: 340px) {
+  .eyebrow { letter-spacing: 1.3px; }
+}

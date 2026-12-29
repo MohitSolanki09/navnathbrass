@@ -3,8 +3,6 @@ import { site } from "@/config/site";
 import styles from "./ComingSoon.module.css";
 
 export default async function ComingSoon() {
-  "use cache";
-
   const mailto = `mailto:${site.email}?subject=${encodeURIComponent(site.subject)}`;
 
   return (

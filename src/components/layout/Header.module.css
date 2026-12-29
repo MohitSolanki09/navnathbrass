@@ -1,0 +1,25 @@
+.header {
+  background: var(--color-black);
+  font: 600 13px/1.51 var(--font-poppins), sans-serif;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--navigation-height);
+  flex-wrap: wrap;
+}
+
+.logo {
+  width: 200px;
+  height: 42.553192px;
+  object-fit: contain;
+}
+
+@media (max-width: 959px) {
+  .logo { width: 145px; height: 30.851065px; }
+}
+@media (max-width: 739px) {
+  .logo { width: 164px; height: 34.893616px; }
+}

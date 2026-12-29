@@ -5,3 +5,5 @@ export const site = {
   description:
     "The new Navnath Brass website is coming soon. Explore our approach to precision in brass manufacturing and supply.",
 };
+
+export const contactHref = `mailto:${site.email}?subject=${encodeURIComponent(site.subject)}`;
