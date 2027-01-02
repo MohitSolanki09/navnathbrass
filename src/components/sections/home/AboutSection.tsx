@@ -6,7 +6,6 @@ import styles from "./AboutSection.module.css";
 const photo = "/images/home/about.webp";
 
 export default function AboutSection() {
-  // Avoid exporting a broken image while the original Figma asset is pending.
   const hasPhoto = existsSync(join(process.cwd(), "public", photo));
 
   return (

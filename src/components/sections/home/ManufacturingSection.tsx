@@ -14,7 +14,7 @@ const processes: readonly ManufacturingProcess[] = [
   {
     label: "01 / PRECISION MACHINING",
     description: "Machined surfaces and threads are checked for fit.",
-    image: "/images/home/manufacturing/precision-machining.webp",
+    image: "/images/home/about.webp",
     alt: "Precision machining of a brass component on an industrial lathe.",
   },
   {

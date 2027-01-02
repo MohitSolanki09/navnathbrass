@@ -21,6 +21,7 @@
   --container-width: 1296px;
   --container-padding: 72px;
   --navigation-height: 84px;
+  scroll-padding-top: var(--navigation-height);
   --navigation-gap: 25px;
   --footer-padding-y: 48px;
   --footer-section-gap: 32px;

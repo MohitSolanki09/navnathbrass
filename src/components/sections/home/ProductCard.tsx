@@ -12,7 +12,14 @@ export default function ProductCard({ product }: { product: Product }) {
     <article className={styles.card}>
       <div className={styles.media}>
         {hasImage && (
-          <Image src={image} alt={alt} fill loading="lazy" className={styles.photo} />
+          <Image
+            src={image}
+            alt={alt}
+            fill
+            loading="lazy"
+            className={styles.photo}
+            style={{ objectPosition: product.objectPosition }}
+          />
         )}
       </div>
       <div className={styles.content}>

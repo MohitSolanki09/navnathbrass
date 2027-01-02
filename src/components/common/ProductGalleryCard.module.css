@@ -1,0 +1,31 @@
+.card {
+  border: 1px solid var(--color-border-card);
+  background: #151515;
+}
+
+.media {
+  position: relative;
+  aspect-ratio: 1.93;
+  background: var(--black);
+}
+
+.photo { object-fit: cover; }
+
+.caption {
+  padding: 15px;
+}
+
+.label {
+  color: var(--color-gold);
+  font: 600 9px/14px var(--font-poppins), sans-serif;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.title {
+  margin-top: 4px;
+  color: var(--white);
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 20px;
+}
